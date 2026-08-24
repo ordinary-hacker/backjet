@@ -3,6 +3,8 @@ name = "backjet"
 version = "0.1.0"
 edition = "2024"
 license = "MPL-2.0"
+description = "A lightweight Rust library for injecting synthetic mouse clicks into windows (even when they're in the background)!"
+repository = "https://github.com/ordinary-hacker/backjet"
 
 [target.'cfg(target_os = "macos")'.dependencies]
 core-graphics = { version = "0.25.0", features = ["elcapitan"] }
