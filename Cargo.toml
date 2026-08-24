@@ -1,0 +1,16 @@
+[package]
+name = "backjet"
+version = "0.1.0"
+edition = "2024"
+license = "MPL-2.0"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+core-graphics = { version = "0.25.0", features = ["elcapitan"] }
+core-foundation = "0.10.0"
+
+[target.'cfg(target_os = "windows")'.dependencies]
+windows = { version = "0.62.0", features = [
+    "Win32_Foundation",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_System_Threading",
+] }
